@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -14,49 +13,184 @@
     }
     *{box-sizing:border-box}
     body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#fbfdff, var(--bg));color:#111}
-    .container{max-width:1100px;margin:40px auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
-.brand{display:flex;gap:14px;align-items:center}
-.logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#fb6b6b);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;box-shadow:var(--shadow)}
-h1{font-size:20px;margin:0}
-p.lead{margin:0;color:var(--muted)}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#fb6b6b);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;box-shadow:var(--shadow)}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted)}
 
-.grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
 
-/* product list */
-.products{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow)}
-.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
-.card{background:var(--glass);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px;align-items:center}
-.card img{width:100%;height:140px;object-fit:contain;border-radius:8px;background:#fff;padding:10px}
-.meta{width:100%;display:flex;flex-direction:column;align-items:flex-start}
-.name{font-weight:600}
-.desc{font-size:13px;color:var(--muted);margin-top:6px}
-.row{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:8px}
-.price{font-weight:700;color:var(--accent)}
-.btn{background:var(--accent);border:none;color:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}
+    /* product list */
+    .products{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+    .card{background:var(--glass);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px;align-items:center}
+    .card img{width:100%;height:140px;object-fit:contain;border-radius:8px;background:#fff;padding:10px}
+    .meta{width:100%;display:flex;flex-direction:column;align-items:flex-start}
+    .name{font-weight:600}
+    .desc{font-size:13px;color:var(--muted);margin-top:6px}
+    .row{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:8px}
+    .price{font-weight:700;color:var(--accent)}
+    .btn{background:var(--accent);border:none;color:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}
 
-/* cart */
-.cart{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow);height:fit-content}
-.cart h3{margin:0 0 10px 0}
-.cart-list{display:flex;flex-direction:column;gap:10px;min-height:80px}
-.cart-item{display:flex;gap:10px;align-items:center}
-.cart-item img{width:48px;height:48px;object-fit:contain;border-radius:8px;background:#fff;padding:6px}
-.cart-item .ci-name{font-size:14px}
-.total{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-weight:700}
-.checkout{width:100%;margin-top:10px}
+    /* cart */
+    .cart{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow);height:fit-content}
+    .cart h3{margin:0 0 10px 0}
+    .cart-list{display:flex;flex-direction:column;gap:10px;min-height:80px}
+    .cart-item{display:flex;gap:10px;align-items:center}
+    .cart-item img{width:48px;height:48px;object-fit:contain;border-radius:8px;background:#fff;padding:6px}
+    .cart-item .ci-name{font-size:14px}
+    .total{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-weight:700}
+    .checkout{width:100%;margin-top:10px}
 
-footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
 
-/* feedback modal */
-.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.35);display:none;align-items:center;justify-content:center}
-.modal{background:var(--card);padding:18px;border-radius:12px;max-width:520px;width:92%;box-shadow:var(--shadow)}
-.field{display:flex;flex-direction:column;margin-bottom:10px}
-label{font-size:13px;margin-bottom:6px}
-input[type=text],input[type=email],textarea,select{padding:10px;border-radius:8px;border:1px solid #e6e9ee;font-size:14px}
-textarea{min-height:100px}
+    /* feedback modal */
+    .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.35);display:none;align-items:center;justify-content:center}
+    .modal{background:var(--card);padding:0;border-radius:12px;max-width:700px;width:95%;box-shadow:var(--shadow);overflow:hidden}
+    iframe{border:0;width:100%;height:800px}
 
-@media (max-width:880px){.grid{grid-template-columns:1fr} .cart{order:-1}}
-
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .cart{order:-1}}
   </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">MC</div>
+        <div>
+          <h1>Montenegro &amp; Carnation Market</h1>
+          <p class="lead">Choose products from Montenegro and Carnation. Simple ordering & feedback.</p>
+        </div>
+      </div>
+      <div>
+        <button class="btn" id="open-feedback">Give Feedback</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="products">
+        <h2 style="margin-top:0">Products</h2>
+        <div class="product-grid" id="product-grid">
+          <!-- products injected here -->
+        </div>
+      </section>
+
+      <aside class="cart">
+        <h3>Your Cart</h3>
+        <div class="cart-list" id="cart-list">
+          <div style="color:var(--muted);font-size:14px">No items yet.</div>
+        </div>
+        <div class="total"><span>Total</span><span id="total">₱0.00</span></div>
+        <div class="checkout">
+          <button class="btn" id="checkout">Checkout</button>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Hosted on GitHub Pages • Sample site for Montenegro &amp; Carnation products
+    </footer>
+  </div>
+
+  <!-- modal feedback -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdGlANnY-jFRgzxUed3FucVSUIMuZHbQVWQs--weLa9tvgOrQ/viewform?embedded=true">
+        Loading…
+      </iframe>
+    </div>
+  </div>
+
+  <script>
+    const products = [
+      {id:1, brand:'Montenegro', name:'Montenegro Beef Caldereta Mix (50g)', price:20.00, desc:'Savory and spicy mix for traditional beef caldereta.', img:'images/mont_caldereta.jpg'},
+      {id:2, brand:'Montenegro', name:'Montenegro Pork Adobo Mix (50g)', price:18.00, desc:'Quick adobo seasoning for tender pork.', img:'images/mont_adobo.jpg'},
+      {id:3, brand:'Carnation', name:'Carnation Evaporated Milk 370ml', price:35.00, desc:'Creamy evaporated milk for desserts and beverages.', img:'images/carnation_evap.jpg'},
+      {id:4, brand:'Carnation', name:'Carnation Condensed Milk 300g', price:40.00, desc:'Sweetened condensed milk, ideal for baking.', img:'images/carnation_condensed.jpg'}
+    ];
+
+    const money = v => '₱' + v.toFixed(2);
+
+    const grid = document.getElementById('product-grid');
+    products.forEach(p=>{
+      const el = document.createElement('div'); el.className='card';
+      el.innerHTML = `
+        <img src="${p.img}" alt="${p.name}" onerror="this.src='https://via.placeholder.com/320x180?text=No+Image'">
+        <div class="meta">
+          <div class="name">${p.name}</div>
+          <div class="desc">${p.desc}</div>
+          <div class="row"><div class="price">${money(p.price)}</div><button class="btn add" data-id="${p.id}">Add</button></div>
+        </div>`;
+      grid.appendChild(el);
+    });
+
+    let cart = [];
+    const cartList = document.getElementById('cart-list');
+    const totalEl = document.getElementById('total');
+
+    function renderCart(){
+      cartList.innerHTML='';
+      if(cart.length===0){
+        cartList.innerHTML='<div style="color:var(--muted);font-size:14px">No items yet.</div>';
+        totalEl.textContent=money(0);
+        return;
+      }
+      let total=0;
+      cart.forEach(item=>{
+        total += item.qty * item.price;
+        const div = document.createElement('div'); div.className='cart-item';
+        div.innerHTML = `
+          <img src="${item.img}" onerror="this.src='https://via.placeholder.com/64x64?text=No'">
+          <div style="flex:1">
+            <div class="ci-name">${item.name}</div>
+            <div style="font-size:13px;color:var(--muted)">Qty: ${item.qty} • ${money(item.price)}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <button class="btn" data-remove="${item.id}" style="background:#e05656">Remove</button>
+          </div>`;
+        cartList.appendChild(div);
+      });
+      totalEl.textContent = money(total);
+    }
+
+    document.addEventListener('click', e=>{
+      if(e.target.matches('.add')){
+        const id = +e.target.dataset.id;
+        const p = products.find(x=>x.id===id);
+        const existing = cart.find(x=>x.id===id);
+        if(existing) existing.qty += 1;
+        else cart.push({...p, qty:1});
+        renderCart();
+      }
+      if(e.target.matches('[data-remove]')){
+        const id = +e.target.getAttribute('data-remove');
+        cart = cart.filter(x=>x.id!==id);
+        renderCart();
+      }
+    });
+
+    document.getElementById('checkout').addEventListener('click', ()=>{
+      if(cart.length===0){
+        alert('Your cart is empty. Add some products first.');
+        return;
+      }
+      const summary = cart.map(i=>`${i.qty}× ${i.name}`).join('\n');
+      alert('Order placed (demo)\n\n' + summary + '\n\nTotal: ' + totalEl.textContent);
+      cart = []; renderCart();
+    });
+
+    const modal = document.getElementById('modal');
+    document.getElementById('open-feedback').addEventListener('click', ()=>{modal.style.display='flex'});
+    modal.addEventListener('click', e=>{
+      if(e.target.id === 'modal') modal.style.display='none';
+    });
+
+    renderCart();
+  </script>
+</body>
+</html>  </style>
 </head>
 <body>
   <div class="container">
